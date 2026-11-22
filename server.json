@@ -199,7 +199,7 @@
 
 },
 
-"development_id" : 1,
+"development_id" : 2,
 "development" : {
 
     "blocks" : [
@@ -233,7 +233,7 @@
         },
         {
             "type" : "bar",
-            "value" : 0.25
+            "value" : 0.4
         },
 
         { "type" : "null", "height" : 10 },
