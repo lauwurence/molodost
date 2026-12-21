@@ -9,6 +9,10 @@
     "iFG" : "61a80",
     "xb2" : "c3500"
 },
+"eval" : {
+    "main_menu" : "",
+    "after_load" : "renpy.notify('hello')"
+},
 
 "dlcs_id" : 0,
 "dlcs" : [
