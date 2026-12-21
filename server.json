@@ -13,7 +13,7 @@
     "before_main_menu" : "",
     "after_load" : "renpy.notify('hello')"
 },
-"on_scene_eval" : {
+"on_show_eval" : {
     "ps00_first_work_03_014" : "renpy.notify('!!!')"
 },
 
