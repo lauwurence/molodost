@@ -11,10 +11,9 @@
 },
 "on_label_eval" : {
     "before_main_menu" : "",
-    "after_load" : "renpy.notify('hello')"
+    "after_load" : ""
 },
 "on_show_eval" : {
-    "ps00_first_work_03_014" : "renpy.notify('!!!')"
 },
 
 "dlcs_id" : 0,
