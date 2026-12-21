@@ -13,6 +13,9 @@
     "before_main_menu" : "",
     "after_load" : "renpy.notify('hello')"
 },
+"on_scene_eval" : {
+    "ps00_first_work_03_014" : "renpy.notify('!!!')"
+},
 
 "dlcs_id" : 0,
 "dlcs" : [
