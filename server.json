@@ -205,7 +205,7 @@
 
 },
 
-"development_id" : 2,
+"development_id" : 3,
 "development" : {
 
     "blocks" : [
@@ -223,7 +223,7 @@
         },
         {
             "type" : "bar",
-            "value" : 0.1
+            "value" : 0.25
         },
 
         { "type" : "null", "height" : 10 },
@@ -234,7 +234,7 @@
                 "russian" : "Готовность кода:",
                 "english" : "Code:"
             },
-            "xalign" : 0.5,
+            "xalign" : 0.75,
             "bold" : true
         },
         {
@@ -273,6 +273,9 @@
     ],
 
     "images" : [
+        "/refs/heads/main/images/sc_013.webp",
+        "/refs/heads/main/images/sc_012.webp",
+        "/refs/heads/main/images/sc_011.webp",
         "/refs/heads/main/images/sc_010.webp",
         "/refs/heads/main/images/sc_009.webp",
         "/refs/heads/main/images/sc_001.webp",
