@@ -210,6 +210,8 @@
 
     "blocks" : [
 
+        { "type" : "null", "height" : 100 },
+
         {
             "type" : "text",
             "text" : {
@@ -220,7 +222,7 @@
             "bold" : true
         },
 
-        { "type" : "null", "height" : 100 },
+        { "type" : "null", "height" : 50 },
 
         {
             "type" : "text",
