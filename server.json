@@ -234,12 +234,12 @@
                 "russian" : "Готовность кода:",
                 "english" : "Code:"
             },
-            "xalign" : 0.75,
+            "xalign" : 0.5,
             "bold" : true
         },
         {
             "type" : "bar",
-            "value" : 0.4
+            "value" : 0.75
         },
 
         { "type" : "null", "height" : 10 },
