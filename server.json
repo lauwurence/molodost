@@ -210,7 +210,17 @@
 
     "blocks" : [
 
-        { "type" : "null", "height" : 200 },
+        {
+            "type" : "text",
+            "text" : {
+                "russian" : "Статус разработки версии 0.2.4:",
+                "english" : "Development status for v0.2.4:"
+            },
+            "xalign" : 0.5,
+            "bold" : true
+        },
+
+        { "type" : "null", "height" : 100 },
 
         {
             "type" : "text",
