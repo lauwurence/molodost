@@ -48,6 +48,28 @@
 "news_id" : 2,
 "news" : {
 
+    "9" :
+    {
+        "label" : {
+            "russian" : "🎄С наступающим Новым 2027 годом! ✨",
+            "english" : "🎄Happy New Year 2027! 🧣✨"
+        },
+        "text" : {
+            "russian" : "Спасибо каждому, кто следил за разработкой, поддерживал проект, писал отзывы и просто ждал релизов. Этот год был непростым, но благодаря вам игра растёт и становится лучше! ...",
+            "english" : "Thank you to everyone who has followed the development, supported the project, left feedback, and patiently waited for new releases. This year hasn't been easy, but thanks to you, the game keeps growing and getting better! ..."
+        },
+        "image" : "/refs/heads/main/images/image_001.webp",
+        "author" : "keyclap",
+        "date" : {
+            "russian" : "31 декабря 2026",
+            "english" : "December 31, 2026"
+        },
+        "link" : {
+            "russian" : "https://boosty.to/keyclap/posts/2f6bbd5a-5b3c-4a43-83a0-6666059e9786",
+            "english" : "https://patreon.com/keyclap/posts/179974681"
+        }
+    },
+
     "8" :
     {
         "label" : {
